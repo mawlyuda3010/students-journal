@@ -1,3 +1,6 @@
+# This program asks for students' grades and saves them in a journal.
+# Enter 0 to finish the grades of one student.
+# Enter "stop" instead of a name to finish the program.
 journal = {}
 name = input("Name of a student ")
 while name != "stop":
